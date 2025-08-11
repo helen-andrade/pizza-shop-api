@@ -18,6 +18,12 @@ bun seed
 bun dev
 ```
 
+
+```sh
+docker compose up -d
+bun dev
+```
+
 ## Features
 
 > The **summary** of the features are listed below. All the features contains E2E tests.
